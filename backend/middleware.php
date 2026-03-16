@@ -1,0 +1,3 @@
+<?php
+// auth middleware handling
+?>

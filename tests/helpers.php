@@ -1,0 +1,3 @@
+<?php
+// standard test helpers
+?>

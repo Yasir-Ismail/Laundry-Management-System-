@@ -1,0 +1,3 @@
+<?php
+// static texts file
+?>

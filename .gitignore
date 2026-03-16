@@ -1,0 +1,4 @@
+# Ignore env files and vendor dependencies
+.env
+vendor/
+node_modules/

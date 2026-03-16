@@ -1,0 +1,3 @@
+<?php
+// version definitions file
+?>

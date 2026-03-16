@@ -1,0 +1,3 @@
+<?php
+// mock objects loader 
+?>

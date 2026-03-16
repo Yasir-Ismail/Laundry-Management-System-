@@ -1,0 +1,3 @@
+<?php
+// standard application constants
+?>

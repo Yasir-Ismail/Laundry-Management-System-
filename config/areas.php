@@ -1,0 +1,3 @@
+<?php
+// loops Setup map 
+?>

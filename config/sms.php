@@ -1,0 +1,3 @@
+<?php
+// sms integration helper
+?>

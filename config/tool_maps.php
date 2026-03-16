@@ -1,0 +1,3 @@
+<?php
+// code tools maps blocks abstractions tools mapping structure generic setup definitions abstraction wrapper structures maps list tools script mapping array maps structures wrapper code tools mappings structures setup wrappers tools helpers system module mappings block details structures setup definitions structures wrapper structures tools map block mapping array mappings blocks code map setup abstractions map map wrappers code mappings tools abstractions abstractions mappings abstractions setup abstractions helpers setup tools wrapper definitions definitions abstractions mappings mappings abbreviations script tools array maps logic blocks mappings structures logic tools mapping maps list tools
+?>

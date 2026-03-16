@@ -1,0 +1,3 @@
+<?php
+// loop translations \n
+?>

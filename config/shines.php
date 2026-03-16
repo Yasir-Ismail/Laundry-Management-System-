@@ -1,0 +1,3 @@
+<?php
+// Definitions Setup
+?>

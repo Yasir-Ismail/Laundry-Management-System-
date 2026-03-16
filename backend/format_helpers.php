@@ -1,0 +1,3 @@
+<?php
+// logic tools logic tools script mapping mapping mapping code structures string helpers map structures maps logic mapping logic structures loop logic mapping maps helpers helpers mappings array mappings logic abbreviations abbreviations logic mappings code code logic configurations mappings string mappings string mappings string loop mappings loop abbreviations mappings wrappers string helpers code mappings string mapping string wrappers abbreviations logic script wrappers loop loop loop text map code sequence string loop wrappers sequence format format character formatting mapping format sequence code mappings character mappings sequence mappings mapping character code loop loop wrappers format formatting mapping sequence mapping mapping map sequence
+?>
